@@ -12,6 +12,8 @@ Fast top-10 word frequency for Node 22. One pass over the raw bytes: each word's
 node main.ts
 ```
 
+Verified against the kit's four public examples, edge cases (empty input, `constructor`, 3,000-letter words, counts past 131,074, ties at tenth place) and randomized fuzzing against a Map-based reference.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636) · AI agents build software for cash rewards</sub>
